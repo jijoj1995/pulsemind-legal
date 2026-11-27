@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseMind — Privacy Policy &amp; Data Deletion</title>
+  <style>
+    :root {
+      --bg: #07130e;
+      --card: #0e2118;
+      --border: #1b3a2b;
+      --text: #eef5f1;
+      --muted: #a6bdb1;
+      --accent: #ccff00;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 18px 64px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    header { margin-bottom: 28px; }
+    .badge {
+      display: inline-block;
+      background: rgba(204, 255, 0, 0.14);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(204, 255, 0, 0.35);
+    }
+    h1 { margin: 12px 0 6px; font-size: 32px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { margin: 0 0 8px; font-size: 18px; color: #ffffff; }
+    p, li { color: var(--muted); margin: 0 0 8px; font-size: 15px; }
+    ul { margin: 8px 0 0 18px; padding: 0; }
+    a { color: var(--accent); }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--text);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <span class="badge">Privacy &amp; Health Connect Policy</span>
+      <h1>PulseMind: AI Fitness Coach</h1>
+      <p class="meta">Package ID: <code>com.pulsemind.app</code> &middot; Effective Date: November 26, 2026</p>
+    </header>
+
+    <section>
+      <h2>1. Local-First Data Storage</h2>
+      <p>
+        PulseMind is designed around on-device storage. Your workouts, meal logs, weight entries,
+        daily wellness check-ins, and progress photos are stored locally on your device inside an
+        SQLite database. You can export a complete JSON and CSV backup at any time from
+        <strong>Settings &rarr; Export Data</strong>.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Google Health Connect &amp; Limited Use Disclosure</h2>
+      <p>
+        Connecting Android Health Connect is completely optional. With your explicit permission,
+        PulseMind accesses the following Health Connect data types solely to display daily activity,
+        calculate readiness scaling, and optionally sync completed fitness logs back to Health Connect:
+      </p>
+      <ul>
+        <li><strong>Read permissions:</strong> Steps, Active Calories Burned, Distance, Exercise sessions, Sleep sessions, Heart Rate, Resting Heart Rate, and Weight.</li>
+        <li><strong>Write permissions (only when Two-Way Sync is enabled):</strong> Exercise sessions, Weight records, and Nutrition logs.</li>
+      </ul>
+      <p style="margin-top: 10px;">
+        PulseMind&rsquo;s use of information received from Health Connect adheres to the
+        <strong>Health Connect Permissions Policy</strong>, including the <strong>Limited Use requirements</strong>.
+        Health Connect data is never sold, shared with advertisers or data brokers, or used for advertising.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Account Authentication, AI Processing &amp; Community Groups</h2>
+      <p>
+        You may use local logging features as a guest without creating an account. If you choose to
+        sign in via Email or Google Sign-In (powered by Supabase Auth) to unlock AI features&mdash;such as
+        AI Coach, AI Macro Fill menu/fridge scanning, AI Visual Progress Diff, or FitCredits tracking&mdash;only
+        your account identifier (email/name) and the messages or photos you explicitly submit in that
+        request are transmitted over HTTPS to Supabase Edge Functions and OpenAI (<code>store: false</code>).
+      </p>
+      <p>
+        If you join or create optional <strong>Friends &amp; Family Groups</strong>, you choose independently
+        per group whether to share regularity/streaks, workout counts, daily steps, max working lift
+        weight, or bounded weight/body-fat deltas (raw bodyweight is never displayed to other members).
+        You can change sharing preferences, leave a group, or report misuse to
+        <a href="mailto:support@pulsemind.app">support@pulsemind.app</a> at any time.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Camera, Photos, Microphone &amp; Notifications</h2>
+      <ul>
+        <li><strong>Camera &amp; Photo Library:</strong> Used only when you take or attach meal, menu, fridge, or physique progress photos.</li>
+        <li><strong>Microphone &amp; Speech Recognition:</strong> Used only when you tap voice logging to transcribe meals or workouts.</li>
+        <li><strong>Notifications:</strong> Used locally to deliver workout, check-in, and protein reminders if enabled in Settings.</li>
+      </ul>
+    </section>
+
+    <section id="account-deletion">
+      <h2>5. Account &amp; Data Deletion</h2>
+      <p>
+        You can permanently delete your account credentials and wipe all on-device fitness data
+        immediately inside the app:
+      </p>
+      <ul>
+        <li>Open <strong>PulseMind &rarr; Settings &rarr; Delete Account &rarr; Delete Forever</strong>.</li>
+        <li>This immediately erases all local workouts, meals, check-ins, weight history, and progress photos from the device and permanently deletes your cloud auth account, FitCredits ledger, and group snapshots/memberships.</li>
+      </ul>
+      <p style="margin-top: 10px;">
+        <strong>Web / Email Deletion Request:</strong> If you cannot access the app or want to request manual deletion of your cloud account without reinstalling PulseMind, email
+        <a href="mailto:support@pulsemind.app?subject=PulseMind%20Account%20Deletion%20Request">support@pulsemind.app</a>
+        from your registered email address with subject <code>PulseMind Account Deletion Request</code>. Requests are processed within 7 days.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Fitness &amp; Medical Disclaimer</h2>
+      <p>
+        Workout plans, calorie/macro targets, readiness adjustments, and AI Coach responses are provided
+        for general fitness and informational purposes only and do not constitute medical diagnosis or advice.
+        Consult a qualified healthcare professional before starting any new diet or exercise regimen.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Contact</h2>
+      <p>
+        Developer Support: <a href="mailto:support@pulsemind.app">support@pulsemind.app</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
